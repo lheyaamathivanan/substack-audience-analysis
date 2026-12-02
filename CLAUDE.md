@@ -128,7 +128,7 @@ git push
 
 - [x] Repo created on GitHub and cloned locally. VS Code being set up with R + Quarto.
 - [x] Data plan decided: Mendeley + gtrendsR + published stats. No Substack scraping.
-- [ ] Add a `.gitignore` line for `data/raw/`. Create `data/raw`, `data/processed`, `R/`, `figures/`, `analysis.qmd`.
-- [ ] Download the Mendeley data (Download All → unzip) into `data/raw/`. Check the file names and sizes.
+- [x] Add a `.gitignore` line for `data/raw/`. Create `data/raw`, `data/processed`, `R/`, `figures/`, `analysis.qmd`.
+- [x] Download the Mendeley data (Download All → unzip) into `data/raw/`. Check the file names and sizes. → one file, `data/raw/Substack Articles & Newsletter Metadata Dataset/substack_v1.parquet` (628 MB), plus the dataset's README.md.
 - [ ] Step 1: import with Arrow and inspect the schema.
 - [ ] Continue the analysis plan above.
