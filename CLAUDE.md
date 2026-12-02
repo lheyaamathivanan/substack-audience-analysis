@@ -109,7 +109,8 @@ substack-audience-analysis/
 
 ## Environment
 
-- macOS (Apple Silicon), R 4.6.1 via Homebrew (`/opt/homebrew/bin/R`), Quarto CLI.
+- macOS (Apple Silicon), **R 4.6.2 (CRAN build, `/usr/local/bin/R`)**, which is what `R` in zsh and Quarto use. All project packages are installed there. A second, older Homebrew R 4.6.1 (`/opt/homebrew/bin/R`) also exists; don't use it. If a terminal says "no package called ...", check `R.version.string`.
+- Project data is on the iCloud-synced Desktop: files can become "dataless" (0 bytes on disk), and then reads time out. Check with `du -h`, and fix with Finder → right-click → Keep Downloaded.
 - Editor: **VS Code** with the R extension (REditorSupport), the Quarto extension, and Claude Code. Positron is also installed.
 - R packages likely needed: `tidyverse`, `arrow`, `lubridate`, `gtrendsR`, `tidytext`, `stopwords`, `broom`, `modelr`, `knitr`. `languageserver` and `httpgd` are for VS Code.
 - `arrow` built from source can take about 10 minutes the first time.
