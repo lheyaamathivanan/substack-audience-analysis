@@ -136,4 +136,5 @@ git push
 - **Decision (Dec 1 2026):** article counts are heavily skewed toward recent posts (about 59% from 2026; monthly counts still rise steeply within the last year), most likely because RSS feeds only show recent posts. So **no growth-over-time or "how long publications stay active" analysis**. Instead, compare niches within the **last 12 months: 2025-10-01 to 2026-09-29** (Sep 2026 ends on the 29th). Exclude "General & Uncategorized". The rising monthly counts are a collection artifact; mention this in the limitations.
 - Note: `category` is per *article*, so one publication can count in several niches.
 - Note: timestamps print in local time (EDT/EST). Set `tz = "UTC"` explicitly before any day-of-week/hour analysis.
-- [ ] Continue the analysis plan above.
+- [x] `analysis.qmd` sections 1–5 written and rendered (data checks, supply, Trends demand with 41 keywords and "podcast" as the anchor, opportunity index). Sports ranks top by a wide margin. Figures render to `analysis_files/figure-commonmark/`.
+- [ ] Next: format benchmarks (title length, subtitles, day/hour in UTC), bootstrap supply, lm/glm models, published audience stats.
