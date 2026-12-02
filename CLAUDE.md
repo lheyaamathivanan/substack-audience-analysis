@@ -131,5 +131,8 @@ git push
 - [x] Data plan decided: Mendeley + gtrendsR + published stats. No Substack scraping.
 - [x] Add a `.gitignore` line for `data/raw/`. Create `data/raw`, `data/processed`, `R/`, `figures/`, `analysis.qmd`.
 - [x] Download the Mendeley data (Download All → unzip) into `data/raw/`. Check the file names and sizes. → one file, `data/raw/Substack Articles & Newsletter Metadata Dataset/substack_v1.parquet` (628 MB), plus the dataset's README.md.
-- [ ] Step 1: import with Arrow and inspect the schema.
+- [x] Step 1: import with Arrow and inspect the schema. No duplicate URLs, no NAs (empty strings and "Unknown" not yet checked), and 12 broken dates (years 1, 2, 24, 1924).
+- **Decision (Dec 1 2026):** article counts are heavily skewed toward recent posts (about 59% from 2026; monthly counts still rise steeply within the last year), most likely because RSS feeds only show recent posts. So **no growth-over-time or "how long publications stay active" analysis**. Instead, compare niches within the **last 12 months: 2025-10-01 to 2026-09-29** (Sep 2026 ends on the 29th). Exclude "General & Uncategorized". The rising monthly counts are a collection artifact; mention this in the limitations.
+- Note: `category` is per *article*, so one publication can count in several niches.
+- Note: timestamps print in local time (EDT/EST). Set `tz = "UTC"` explicitly before any day-of-week/hour analysis.
 - [ ] Continue the analysis plan above.
